@@ -1,0 +1,7 @@
+C:\Users\ahmet\Desktop\NedelkinDemo-module2\NedelkinDemo-module2\NedelkinDemo\obj\Debug\NedelkinDemo.csproj.AssemblyReference.cache
+C:\Users\ahmet\Desktop\NedelkinDemo-module2\NedelkinDemo-module2\NedelkinDemo\obj\Debug\DemoAkhmetkhanov.Form1.resources
+C:\Users\ahmet\Desktop\NedelkinDemo-module2\NedelkinDemo-module2\NedelkinDemo\obj\Debug\NedelkinDemo.Tovar.resources
+C:\Users\ahmet\Desktop\NedelkinDemo-module2\NedelkinDemo-module2\NedelkinDemo\obj\Debug\NedelkinDemo.Properties.Resources.resources
+C:\Users\ahmet\Desktop\NedelkinDemo-module2\NedelkinDemo-module2\NedelkinDemo\obj\Debug\NedelkinDemo.csproj.GenerateResource.cache
+C:\Users\ahmet\Desktop\NedelkinDemo-module2\NedelkinDemo-module2\NedelkinDemo\obj\Debug\NedelkinDemo.csproj.CoreCompileInputs.cache
+C:\Users\ahmet\Desktop\DemoAkhmethanov\DemoAkhmethanov\obj\Debug\DemoAkhmethanov.csproj.AssemblyReference.cache
